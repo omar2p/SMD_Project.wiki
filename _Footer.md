@@ -1,30 +1,17 @@
-Teacher:
-
-Age range: 25-65 years old
-Education level: Tertiary
-Experience: Extensive experience in teaching, may have used various online learning platforms in the past
-Technical expertise: Proficient in using computers and technology, may have expertise in using various educational software
-Characteristics: May have different teaching styles and preferences, may have varying levels of comfort with technology, may have limited time for managing the platform due to teaching and administrative responsibilities.
-The teacher is the primary user of the platform and has various responsibilities such as creating and managing courses, uploading and organizing course content, setting assignments, monitoring student progress, and communicating with students and parents. The teacher is expected to be proficient in using the platform and must be able to troubleshoot any issues that arise. The teacher may have different teaching styles and preferences that require customization and flexibility of the platform. The teacher may also have limited time to manage the platform due to their teaching and administrative responsibilities.
-
-
-
-Student:
-
-Age range: 6-24 years old
-Education level: Primary, secondary, tertiary
-Experience: May have some experience with online learning platforms but may not be proficient in using technology
-Technical expertise: Basic computer skills, familiarity with social media and messaging apps
-Characteristics: Diverse backgrounds, learning styles, and interests. May have limited access to technology or internet connectivity. May have varying levels of engagement with the platform.
-The student is the primary user of the platform and must be able to access course materials, complete assignments, and receive feedback from teachers. The student's learning styles and interests must be considered when designing the platform to ensure a personalized and engaging learning experience. The student may have varying levels of engagement with the platform, and it is essential to provide features such as gamification, multimedia content, and social interaction to promote engagement. The student may have limited access to technology or internet connectivity, and it is necessary to provide offline access to course materials and assignments.
-
-
-Parent/Guardian:
-
-Age range: 25-65 years old
-Education level: Varies
-Experience: May have experience using online platforms for personal or professional use
-Technical expertise: Basic computer skills, familiarity with social media and messaging apps
-Characteristics: May have varying levels of involvement in their children's education. May have limited access to technology or internet connectivity. May have concerns regarding their children's privacy and security. May be interested in tracking their children's progress and communicating with teachers.
-The parent is a secondary user of the platform and has a role in monitoring their children's progress, viewing grades and assignments, and communicating with teachers. The parent may have varying levels of involvement in their children's education, and it is necessary to provide features such as progress tracking, notifications, and communication channels to promote their engagement. The parent may have limited access to technology or internet connectivity, and it is essential to provide user-friendly and accessible interfaces to facilitate their use of the platform. The parent may also have concerns regarding their children's privacy and security, and it is necessary to ensure the platform's compliance with relevant regulations and policies.
+Dependencies :
+- Students must submit their assignment before the deadline. There is no submission after the required data and time, or else they
+will get a 0 for that task.
+- There will be no more than 4 course/subject evaluation methods per day. More than this means more workload for students and reciprocally more work for teachers or parents.
+- The application is not designed for an unlimited number of students. The capacity of the system holds no more than 20 teachers and 100 students.
+With each student there will also be his/her respective parent/s, so that should not be more than 120.
+- The subject will have a limited number of assignments/quizzes/projects/exams that should not exceed 100% altogether.
+- To make the communication process between the students and the teachers/parents possible, notifications need to be sent to all these
+three to ensure that everything is being notified.
+- Teachers need to have a graphical description regarding the child's academic performance/activity progress so that they can make their
+assessments more accurately and objectively.
+- A forum for the communication between the students is mandatory, so that they can share any difficulties they have about certain
+questions together.
+- A syllabus system is strictly requested too; in this way, the course can be divided into sections, topics, assessment methods, learning objectives,
+and the weight in percentage for each assessment method.
+- Students need to be enrolled by a teacher to be part of a certain course, and the lack of a login systems (so that the parents/students/teachers can enter the system) is prohibited
 
