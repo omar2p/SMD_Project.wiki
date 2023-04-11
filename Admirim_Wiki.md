@@ -1,4 +1,5 @@
 Admirim's work
+
 In today's world, education has become more important than ever. With the rapid pace of technological advancement, it is necessary for people to continuously update their skills and knowledge to stay competitive in the job market. However, traditional education systems are often not able to keep up with these changes, leaving many people struggling to find ways to access the information they need to succeed.
 
 This is where an education platform comes in. An education platform is an online platform that provides access to a wide range of educational resources, including courses, tutorials, and other learning materials. The platform can be accessed from anywhere in the world, at any time, making it easy for people to fit learning into their busy lives.
