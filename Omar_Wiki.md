@@ -8,7 +8,10 @@ Parents will be able to monitor their child's academic performance and progress,
 
 Students will be able to access course material, including presentations, handouts, and assignments, complete and submit assignments and assessments, track their own academic performance and progress, and communicate with teachers through the platform's messaging system.
 
-The platform will be accessible through a web browser and will include mobile applications for Android and iOS devices.   The application will have a three-level user system: Teacher, Parent, and Student.   Each user will have different views and functionalities based on their roles.  
+The platform will be accessible through a web browser and will include mobile applications for Android and iOS devices.   The application will have a three-level user system: Teacher, Parent, and Student.   Each user will have different views and functionalities based on their roles. 
+ 
 The software will be designed to create a user-friendly, comprehensive, and scalable platform that will streamline the educational experience for everyone involved. 
 
-Teachers will be able to easily upload and manage course material, while students will be able to access and complete assignments and exams from a single location. Parents will be able to monitor their children's progress and communicate with teachers to stay informed about their child's academic performance. Overall, the aim of the educational platform is to create a centralized location for managing coursework, assignments, and progress tracking, providing an enhanced learning experience for all users involved.
+Teachers will be able to easily upload and manage course material, while students will be able to access and complete assignments and exams from a single location. Parents will be able to monitor their children's progress and communicate with teachers to stay informed about their child's academic performance.  
+
+Overall, the aim of the educational platform is to create a centralized location for managing coursework, assignments, and progress tracking, providing an enhanced learning experience for all users involved.
