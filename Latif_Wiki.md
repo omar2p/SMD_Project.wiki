@@ -1,1 +1,2 @@
 Latif's work:
+Week 5 --> Worked on 1.2  (Purpose and Scope of this Specification) Described the purpose of this specification and its intended audience. Have written in bullet points of In Scope and Out of Scope.
