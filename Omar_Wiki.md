@@ -1,2 +1,2 @@
-Omar's work:
+Omar's work:  
 Week 5 --> Worked on 1.1 (Project Overview) Described the purpose of this specification and its intended audience. I designed and described an educational platform for teachers, parents, and students, which serves as a comprehensive learning management system (LMS) with features such as course content management, progress tracking, and communication tools. The aim is to create a user-friendly and scalable platform to enhance the educational experience for all users involved.
