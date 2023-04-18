@@ -19,7 +19,7 @@ Worked in the use case diagram with Fatjon Hodo and Admirim Kasolli, i took part
 ### Fatjon's work:  
 Worked on use case diagrams, together with Endi Guri and Admirim Kasolli, to represent the interaction between the students/parents/teachers and represent the functionality for each of them separately. The information used to construct the use case was taken from the general description of the project. All the changes were saved in the document.
 
-## Juljan's work:  
+### Juljan's work:  
 
 # Week 5 
   
