@@ -1,16 +1,7 @@
-Dependencies :
-- Students must submit their assignment before the deadline. There is no submission after the required data and time, or else they
-will get a 0 for that task.
-- There will be no more than 4 course/subject evaluation methods per day. More than this means more workload for students and reciprocally more work for teachers or parents.
-- The application is not designed for an unlimited number of students. The capacity of the system holds no more than 20 teachers and 100 students.
-With each student there will also be his/her respective parent/s, so that should not be more than 120.
-- The subject will have a limited number of assignments/quizzes/projects/exams that should not exceed 100% altogether.
-- To make the communication process between the students and the teachers/parents possible, notifications need to be sent to all these
-three to ensure that everything is being notified.
-- Teachers need to have a graphical description regarding the child's academic performance/activity progress so that they can make their
-assessments more accurately and objectively.
-- A forum for the communication between the students is mandatory, so that they can share any difficulties they have about certain
-questions together.
-- A syllabus system is strictly requested too; in this way, the course can be divided into sections, topics, assessment methods, learning objectives,
-and the weight in percentage for each assessment method.
-- Students need to be enrolled by a teacher to be part of a certain course, and the lack of a login systems (so that the parents/students/teachers can enter the system) is prohibited
+Fatjon's work:
+
+Week 5
+Worked on 2.5 (Dependencies) that was related to determining the components/conditions so that the software could function properly, including the quantity of the workload (in terms of assignments and other evaluation methods that the teachers should submit to students and the students must in turn complete), the capacity of teachers/students/parents that will be in the platform, notification events etc.
+
+Week 6
+Worked on use case diagrams, together with Endi Guri and Admirim Kasolli, to represent the interaction between the students/parents/teachers and represent the functionality for each of them separately. The information used to construct the use case was taken from the general description of the project. All the changes were saved in the document.
