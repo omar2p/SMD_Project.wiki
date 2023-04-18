@@ -13,3 +13,10 @@ Worked on 2.1 (Product Context) Described the reasons why such a product is need
 
 Brinaldo's work:  
 Worked on 2.2(User Characteristics).Described in details User characteristics,their age,education level and their experience for every User.
+
+Endi's work:  
+Describing any items that will constrain the design options, including: parallel operation with an old system, audit functions, criticality of the application, system resource constraints, other design constraints and access, management also security.
+
+Fatjon's work:  
+
+Julja's work:  
