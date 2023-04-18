@@ -7,3 +7,6 @@ Worked on 1.2 (Purpose and Scope of this Specification) Described the purpose of
   
 Omar's work:  
 Worked on 1.1 (Project Overview) Described the purpose of this specification and its intended audience. Designed and described an educational platform for teachers, parents, and students, which serves as a comprehensive learning management system (LMS) with features such as course content management, progress tracking, and communication tools.
+
+Admirim's work:  
+Worked on 2.1 (Product Context) Described the reasons why such a product is needed. This section describes the needs and in a broad term the function of the product that we intend to do.
