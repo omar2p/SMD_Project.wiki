@@ -2,7 +2,8 @@ Weekly Progress:
 
 # Week 8  
 ### Latif's work:  
-Updated the state diagrams, for each user's action created a separate diagram.   
+Updated the state diagrams, for each user's action created a separate diagram.  
+As well as a logout action diagram.   
   
     Teacher: addContentToCourse, createNewCourse, gradeAssignments;  
     Student: submitAssignment, viewCourseContent;  
