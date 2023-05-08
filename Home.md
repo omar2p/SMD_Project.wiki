@@ -1,7 +1,12 @@
 Weekly Progress:
 
-# Week 7  
-### Latif's work:   
+# Week 8  
+### Latif's work:  
+Updated the state diagrams, for each user's action created a separate diagram.   
+  
+    Teacher: addContentToCourse, createNewCourse, gradeAssignments;  
+    Student: submitAssignment, viewCourseContent;  
+    Parent: viewChildsAssignments, viewChildsProgress;  
 
   
 ### Omar's work:  
