@@ -20,7 +20,7 @@ Worked on 3.1 (Functional Requirements) in the requirements document.
 
 
 ### Endi's work:  
-
+Modified and reorganized the activity diagram by adding the end nodes
 
 ### Fatjon's work:  
 
