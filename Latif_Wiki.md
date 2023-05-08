@@ -7,6 +7,6 @@ Week 6 --> Had to work on creating a state diagram with Brinaldo, for the first 
 
 
 Week 8 --> Updated the state diagrams, for each user's action created a diagram.   
-           Teacher: addContentToCourse, createNewCourse, gradeAssignments;  
-           Student: submitAssignment, viewCourseContent;  
-           Parent: viewChildsAssignments, viewChildsProgress;  
+    Teacher: addContentToCourse, createNewCourse, gradeAssignments;  
+    Student: submitAssignment, viewCourseContent;  
+    Parent: viewChildsAssignments, viewChildsProgress;  
