@@ -14,7 +14,7 @@ As well as a logout action diagram.
 Worked on 3.1 (Functional Requirements) in the requirements document.  
 
 ### Admirim's work:  
-
+Modified the missing parts for the missing activity diagrams that were required in the last meeting with the professor. 
 
 ### Brinaldo's work:  
 Updated the state diagram with the instructions that Mrs.Julia explained to us.For each user i created a diagram. 
