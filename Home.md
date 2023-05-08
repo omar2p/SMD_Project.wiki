@@ -11,7 +11,7 @@ As well as a logout action diagram.
 
   
 ### Omar's work:  
-Week 9 --> I worked on 3.1 (Functional Requirements) in the requirements document.  
+Worked on 3.1 (Functional Requirements) in the requirements document.  
 
 ### Admirim's work:  
 
