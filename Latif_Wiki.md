@@ -6,7 +6,7 @@ Week 5 --> Worked on 1.2  (Purpose and Scope of this Specification) Described th
 Week 6 --> Had to work on creating a state diagram with Brinaldo, for the first phase did a simple one. Looking forward to improve.
 
 
-Week 8 --> Updated the state diagrams, for each user's action created a diagram.   
+Week 8 --> Updated the state diagrams, for each user's action created a separate diagram.   
   
     Teacher: addContentToCourse, createNewCourse, gradeAssignments;  
     Student: submitAssignment, viewCourseContent;  
