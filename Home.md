@@ -1,5 +1,28 @@
 Weekly Progress:
 
+# Week 7  
+### Latif's work:   
+
+  
+### Omar's work:  
+
+
+### Admirim's work:  
+
+
+### Brinaldo's work:  
+
+
+### Endi's work:  
+
+
+### Fatjon's work:  
+
+
+### Juljan's work:  
+
+
+
 # Week 6  
 ### Latif's work:   
 Had to work on creating a state diagram with Brinaldo, for the first phase did a simple one. Looking forward to improve.
