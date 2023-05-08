@@ -17,6 +17,7 @@ Worked on 3.1 (Functional Requirements) in the requirements document.
 
 
 ### Brinaldo's work:  
+Updated the state diagram with the instructions that Mrs.Julia explained to us.For each user i created a diagram. 
 
 
 ### Endi's work:  
