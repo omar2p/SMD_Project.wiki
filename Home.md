@@ -24,7 +24,7 @@ Updated the state diagram with the instructions that Mrs.Julia explained to us.F
 Modified and reorganized the activity diagram by adding the end nodes
 
 ### Fatjon's work:  
-Modified the Use Case Diagrams which was requested by the assistant lecturer of this course, M.Sc Julia Marku.  The format was initially photo-like, captured with the phone due to the lack of capabilities of the software, but they were changed to a Word document screenshot format afterwards. Every diagram that was made on the software that made UML diagrams was captured by a screenshot and then saved with the respective image extension.
+Modified the Use Case Diagrams which was requested by the assistant lecturer of this course, M.Sc Julia Marku.  The format was initially photo-like, captured with the phone due to the lack of capabilities of the software, but they were changed to a Word document screenshot format afterwards. Every diagram that was made on the software that made UML diagrams was captured by a screenshot and then saved with the respective image extension. What was also modified was the right side of the use case. It has the other actors with which the actor of the left side has the relationship with.
 
 ### Juljan's work:  
 
