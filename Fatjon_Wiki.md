@@ -5,3 +5,12 @@ Worked on 2.5 (Dependencies) that was related to determining the components/cond
 
 Week 6  
 Worked on use case diagrams, together with Endi Guri and Admirim Kasolli, to represent the interaction between the students/parents/teachers and represent the functionality for each of them separately. The information used to construct the use case was taken from the general description of the project. All the changes were saved in the document.
+
+Week 9
+Modified the Use Case Diagrams which was requested by the assistant lecturer of this course, M.Sc Julia Marku. The format was initially photo-like, captured with the phone due to the lack of capabilities of the software, but they were changed to a Word document screenshot format afterwards. Every diagram that was made on the software that made UML diagrams was captured by a screenshot and then saved with the respective image extension. What was also modified was the right side of the use case. It has the other actors with which the actor of the left side has the relationship with.
+
+Week 10
+Modified the use case diagrams in response to M.Sc. Julia Marku, the course's assistant lecturer's request. Due to the software's limitations, the format was initially captured as a photo-like image on the phone; however, they were later modified to a screenshot of a Word document. Every diagram created using the UML diagramming software was screenshotted and then saved with the corresponding picture extension. The right side of the use case was also changed. It contains the other actors who are related to the actor on the left side.
+
+
+
