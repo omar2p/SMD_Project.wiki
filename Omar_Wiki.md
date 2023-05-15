@@ -3,4 +3,6 @@ Week 5 --> Worked on 1.1 (Project Overview) Described the purpose of this specif
 
 Week 6 --> Activity diagrams for the LMS project have been added to the repository. These diagrams visually represent the various activities and sequences involved in the project, and serve as a helpful reference for understanding the project flow.  
 
-Week 9 --> I worked on 3.1 (Functional Requirements) in the requirements document.  
+Week 9 --> I worked on 3.1 (Functional Requirements) in the requirements document.   
+
+Week 10 --> I worked on 3.1 (Functional Requirements) in the requirements document.  
