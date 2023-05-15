@@ -11,3 +11,6 @@ Week 9 --> Updated the state diagrams, for each user's action created a separate
     Teacher: addContentToCourse, createNewCourse, gradeAssignments;  
     Student: submitAssignment, viewCourseContent;  
     Parent: viewChildsAssignments, viewChildsProgress;  
+
+
+Week 10 --> Checked what we had to do for this week, nothing extra than last week as Omar had completed the section the last week.
