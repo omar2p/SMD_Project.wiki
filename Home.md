@@ -1,5 +1,34 @@
 Weekly Progress:
 
+# Week 10     
+### Latif's work:  
+Updated the state diagrams, for each user's action created a separate diagram.  
+As well as a logout action diagram.   
+  
+    Teacher: addContentToCourse, createNewCourse, gradeAssignments;  
+    Student: submitAssignment, viewCourseContent;  
+    Parent: viewChildsAssignments, viewChildsProgress;  
+
+  
+### Omar's work:  
+Worked on 3.1 (Functional Requirements) in the requirements document.  
+
+### Admirim's work:  
+Modified the missing parts for the missing activity diagrams that were required in the last meeting with the professor. 
+
+### Brinaldo's work:  
+Updated the state diagram with the instructions that Mrs.Julia explained to us.For each user i created a diagram. 
+
+
+### Endi's work:  
+Modified and reorganized the activity diagram by adding the end nodes
+
+### Fatjon's work:  
+Modified the Use Case Diagrams which was requested by the assistant lecturer of this course, M.Sc Julia Marku.  The format was initially photo-like, captured with the phone due to the lack of capabilities of the software, but they were changed to a Word document screenshot format afterwards. Every diagram that was made on the software that made UML diagrams was captured by a screenshot and then saved with the respective image extension. What was also modified was the right side of the use case. It has the other actors with which the actor of the left side has the relationship with.
+
+### Juljan's work:  
+
+
 # Week 9    
 ### Latif's work:  
 Updated the state diagrams, for each user's action created a separate diagram.  
