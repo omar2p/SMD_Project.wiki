@@ -1,5 +1,29 @@
 Weekly Progress:
 
+# Week 11     
+### Latif's work:  
+
+
+  
+### Omar's work:  
+Edited my part (first 10 requirements) in 3.1 (Functional Requirements). 
+
+### Admirim's work:  
+
+
+### Brinaldo's work:  
+ 
+
+
+### Endi's work:  
+
+
+### Fatjon's work:  
+
+
+### Juljan's work:  
+
+
 # Week 10     
 ### Latif's work:  
 Updated the state diagrams, for each user's action created a separate diagram.  
