@@ -8,4 +8,4 @@ Week 9 --> Modified the missing parts for the missing activity diagrams that wer
 
 Week 10 --> Modified the missing parts for the missing activity diagrams that were required in the last meeting with the professor.
 
-Week 11 --> Did the communication diagrams.
+Week 11 --> Did the communication diagrams for
