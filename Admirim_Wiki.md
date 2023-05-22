@@ -8,4 +8,4 @@ Week 9 --> Modified the missing parts for the missing activity diagrams that wer
 
 Week 10 --> Modified the missing parts for the missing activity diagrams that were required in the last meeting with the professor.
 
-Week 11 --> Did the communication diagrams for
+Week 11 --> Did the communication diagrams for: 1. User login, 2. Students receive notifications or deadlines, 3. Parents monitor their children, 4. Teacher uploads or sends materials/assignments, 5. Students submit their assignments, 6. Teachers, students, and parents communication btw them.
