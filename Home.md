@@ -19,6 +19,7 @@ Edited my part (first 10 requirements) in 3.1 (Functional Requirements).
 
 
 ### Fatjon's work:  
+Made the sequence diagrams for the following six situations: 1) User logs in, 2) Teacher uploads/sends materials/assignments, 3) Parents monitor their children, 4) Students receive notifications/deadlines, 5) Student submits his/her assignment, 6) Teachers, students, parents when interacting together.
 
 
 ### Juljan's work:  
