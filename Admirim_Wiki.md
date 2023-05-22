@@ -6,4 +6,6 @@ Week 6 --> Worked with Endi and Fatjon on use case diagrams, representing their 
 
 Week 9 --> Modified the missing parts for the missing activity diagrams that were required in the last meeting with the professor.
 
-Week 10 --> 
+Week 10 --> Modified the missing parts for the missing activity diagrams that were required in the last meeting with the professor.
+
+Week 11 --> Did the communication diagrams.
