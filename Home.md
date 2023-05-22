@@ -9,7 +9,7 @@ Added 10 other functional requirements to the documentation. Mostly tried to fin
 Edited my part (first 10 requirements) in 3.1 (Functional Requirements). 
 
 ### Admirim's work:  
-
+Did the communication diagrams for: 1. User login, 2. Students receive notifications or deadlines, 3. Parents monitor their children, 4. Teacher uploads or sends materials/assignments, 5. Students submit their assignments, 6. Teachers, students, and parents communication btw them.  
 
 ### Brinaldo's work:  
  
