@@ -2,7 +2,7 @@ Weekly Progress:
 
 # Week 11     
 ### Latif's work:  
-
+Added 10 other functional requirements to the documentation. Mostly tried to find requirements with priorities 2 or 3.  
 
   
 ### Omar's work:  
