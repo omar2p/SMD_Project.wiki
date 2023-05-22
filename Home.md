@@ -14,6 +14,8 @@ Edited my part (first 10 requirements) in 3.1 (Functional Requirements).
 ### Brinaldo's work:  
  
 
+Worked on 3.1(Functional Requirement)Added 10 functional requirement on the table
+
 
 ### Endi's work:  
 
