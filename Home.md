@@ -15,7 +15,7 @@ I worked on 3.2.2 (Organizational Requirements) and 3.2.3 (External Requirements
 
 
 ### Endi's work:  
-
+Created the 3 class diagrams: userLogin, studentSubmitsAssignment and parentMonitorChildren
 
 ### Fatjon's work:  
 
@@ -41,7 +41,7 @@ Worked on 3.1(Functional Requirement)Added 10 functional requirement on the tabl
 
 
 ### Endi's work:  
-
+Created the 3 class diagrams: userLogin, studentSubmitsAssignment and parentMonitorChildren
 
 ### Fatjon's work:  
 Made the sequence diagrams for the following six situations: 1) User logs in, 2) Teacher uploads/sends materials/assignments, 3) Parents monitor their children, 4) Students receive notifications/deadlines, 5) Student submits his/her assignment, 6) Teachers, students, parents when interacting together.
