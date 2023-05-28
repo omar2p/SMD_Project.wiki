@@ -1,5 +1,28 @@
 Weekly Progress:
 
+# Week 12     
+### Latif's work:  
+
+
+  
+### Omar's work:  
+I worked on 3.2.2 (Organizational Requirements) and 3.2.3 (External Requirements).
+
+### Admirim's work:  
+
+
+### Brinaldo's work:  
+
+
+### Endi's work:  
+
+
+### Fatjon's work:  
+
+
+### Juljan's work:  
+
+
 # Week 11     
 ### Latif's work:  
 Added 10 other functional requirements to the documentation. Mostly tried to find requirements with priorities 2 or 3.  
