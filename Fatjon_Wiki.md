@@ -18,5 +18,8 @@ Week 11
 
 Made the sequence diagrams for the following six situations: 1) User logs in,  2) Teacher uploads/sends materials/assignments,  3) Parents monitor their children,  4) Students receive notifications/deadlines,  5) Student submits his/her assignment,  6) Teachers, students, parents when interacting together. 
 
+Week 12
+
+Made the changes in the diagrams that were requested by the assistant of tne course, M.SC Julia Marku.
 
 
