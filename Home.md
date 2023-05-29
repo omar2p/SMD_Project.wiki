@@ -17,7 +17,7 @@ I worked on 3.2.2 (Organizational Requirements) and 3.2.3 (External Requirements
 ### Endi's work:  
 Created the 3 class diagrams: userLogin, studentSubmitsAssignment and parentMonitorChildren
 
-### Fatjon's work:  
+### Fatjon's work: Made changes in the login sequence diagram and made the class diagram for the followings:  4) Students receive notifications/deadlines, 5) Student submits his/her assignment, 6) Teachers, students, parents when interacting together.
 
 
 ### Juljan's work:  
