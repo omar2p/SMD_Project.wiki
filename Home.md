@@ -2,7 +2,7 @@ Weekly Progress:
 
 # Week 12     
 ### Latif's work:  
-
+This week I had to work on the Domain Requirements.
 
   
 ### Omar's work:  
