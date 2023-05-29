@@ -16,3 +16,5 @@ Week 9 --> Updated the state diagrams, for each user's action created a separate
 Week 10 --> Checked what we had to do for this week, nothing extra than last week as Omar had completed the section the last week.  
 
 Week 11 --> Added 10 other functional requirements to the documentation. Mostly tried to find requirements with priorities 2 or 3.
+
+Week 12 --> This week I had to work on the Domain Requirements.
