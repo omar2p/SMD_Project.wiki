@@ -9,6 +9,7 @@ Worked on creating Data Flow Diagrams, created several different ones for each l
 I worked on ER Diagram
 
 ### Admirim's work:  
+Worked on bpmn.
 
 
 ### Brinaldo's work:  
@@ -34,6 +35,7 @@ This week I had to work on the Domain Requirements.
 I worked on 3.2.2 (Organizational Requirements) and 3.2.3 (External Requirements).
 
 ### Admirim's work:  
+Changed the communication diagrams based on the feedback taken during class by the teacher.
 
 
 ### Brinaldo's work:  
