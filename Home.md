@@ -3,7 +3,7 @@ Weekly Progress:
 
 # Week 13     
 ### Latif's work:  
-
+Worked on creating Data Flow Diagrams, created several different ones for each level (0, 1, 2).
   
 ### Omar's work:  
 I worked on ER Diagram
