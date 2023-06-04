@@ -18,6 +18,8 @@ I worked on ER Diagram
 
 ### Fatjon's work:
 
+Worked on Use Cases Extended, which were stories that described what the function of the use cases was. All the changes made were saved in the Requirements Document. What was changed was also the fact that the previous Use Case photos were changed since they were in a different format now. 
+
 
 
 ### Juljan's work:  
