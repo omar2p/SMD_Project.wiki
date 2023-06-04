@@ -10,3 +10,6 @@ Week 10 --> I worked on 3.1 (Functional Requirements) in the requirements docume
 Week 11 --> Edited my part (first 10 requirements) on 3.1 (Functional Requirements) in the requirements document.  
 
 Week 12--> I worked on 3.2.2 (Organizational Requirements) and 3.2.3 (External Requirements)
+
+Week 13--> I worked on ER Diagram
+
