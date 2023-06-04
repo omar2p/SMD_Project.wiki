@@ -12,7 +12,7 @@ I worked on ER Diagram
 Worked on bpmn.
 
 
-### Brinaldo's work:  
+### Brinaldo's work:  Finish 3.2 Non-Functional requirements with all the updates that needed to be done 
 
 
 ### Endi's work:  
@@ -38,7 +38,8 @@ I worked on 3.2.2 (Organizational Requirements) and 3.2.3 (External Requirements
 Changed the communication diagrams based on the feedback taken during class by the teacher.
 
 
-### Brinaldo's work:  
+### Brinaldo's work:  I worked on 3.2 Non-Functional Requirements.
+
 
 
 ### Endi's work:  
