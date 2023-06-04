@@ -1,5 +1,28 @@
 Weekly Progress:
 
+
+# Week 13     
+### Latif's work:  
+
+  
+### Omar's work:  
+I worked on ER Diagram
+
+### Admirim's work:  
+
+
+### Brinaldo's work:  
+
+
+### Endi's work:  
+
+### Fatjon's work:
+
+
+
+### Juljan's work:  
+
+
 # Week 12     
 ### Latif's work:  
 This week I had to work on the Domain Requirements.
