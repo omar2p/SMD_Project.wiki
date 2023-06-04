@@ -20,6 +20,10 @@ Made the sequence diagrams for the following six situations: 1) User logs in,  2
 
 Week 12
 
-Made the changes in the diagrams that were requested by the assistant of tne course, M.SC Julia Marku.
+Made the changes in the diagrams that were requested by the assistant of the course, M.SC Julia Marku.
+
+Week 13
+
+Worked on Use Cases Extended that explained the purpose of the use cases. The Requirements Document was updated with every change that was made. The earlier Use Case photos were also altered because they were now in a different format, which was another change.
 
 
